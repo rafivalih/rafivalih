@@ -1,4 +1,4 @@
-💫 About Me
+# 💫 About Me:
 I am a Frontend Developer with hands-on experience in building responsive and user-friendly web applications using React, JavaScript, HTML, CSS, and Tailwind CSS. I have completed multiple real-world frontend projects, including a Personal Portfolio, Notes App, Quiz App, Tic Tac Toe Game, and fully responsive single-page designs, focusing on clean UI, usability, and performance.Currently, I am learning Java Full Stack Development, with a strong foundation in Core Java and Core Data Structures & Algorithms (DSA). I am actively expanding my backend skills and working toward building scalable, end-to-end applications.I enjoy learning through practical implementation, continuously improving my problem-solving skills, and writing maintainable, efficient code. I am open to collaborating on frontend and beginner-to-intermediate full-stack projects and am eager to contribute to impactful software solutions while growing as a full-stack developer.
 
 
