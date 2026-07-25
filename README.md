@@ -20,6 +20,8 @@ I enjoy transforming ideas into practical applications and continuously expandin
 ![Context API](https://img.shields.io/badge/Context_API-008080?style=for-the-badge\&logo=react\&logoColor=white)
 ![Responsive Web Design](https://img.shields.io/badge/Responsive_Design-8A2BE2?style=for-the-badge\&logo=googlechrome\&logoColor=white)
 ![SEO](https://img.shields.io/badge/SEO-228B22?style=for-the-badge\&logo=google\&logoColor=white)
+![Static Site Generation (SSG)](https://img.shields.io/badge/Static_Site_Generation_\(SSG\)-FF6F61?style=for-the-badge\&logo=nextdotjs\&logoColor=white)
+![Server-Side Rendering (SSR)](https://img.shields.io/badge/Server--Side_Rendering_\(SSR\)-4B0082?style=for-the-badge\&logo=nextdotjs\&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge\&logo=openjdk\&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge\&logo=springboot\&logoColor=white)
 ![Spring Framework](https://img.shields.io/badge/Spring_Framework-32CD32?style=for-the-badge\&logo=spring\&logoColor=white)
