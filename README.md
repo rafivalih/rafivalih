@@ -8,8 +8,6 @@ I enjoy transforming ideas into practical applications and continuously expandin
 
 # 💻 Tech Stack:
 
-### 🎨 Frontend
-
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge\&logo=react\&logoColor=61DAFB)
 ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge\&logo=react-router\&logoColor=white)
 ![Redux](https://img.shields.io/badge/Redux-764ABC?style=for-the-badge\&logo=redux\&logoColor=white)
@@ -22,9 +20,6 @@ I enjoy transforming ideas into practical applications and continuously expandin
 ![Context API](https://img.shields.io/badge/Context_API-008080?style=for-the-badge\&logo=react\&logoColor=white)
 ![Responsive Web Design](https://img.shields.io/badge/Responsive_Design-8A2BE2?style=for-the-badge\&logo=googlechrome\&logoColor=white)
 ![SEO](https://img.shields.io/badge/SEO-228B22?style=for-the-badge\&logo=google\&logoColor=white)
-
-### ⚙️ Backend & Java
-
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge\&logo=openjdk\&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge\&logo=springboot\&logoColor=white)
 ![Spring Framework](https://img.shields.io/badge/Spring_Framework-32CD32?style=for-the-badge\&logo=spring\&logoColor=white)
@@ -33,22 +28,13 @@ I enjoy transforming ideas into practical applications and continuously expandin
 ![JDBC](https://img.shields.io/badge/JDBC-DAA520?style=for-the-badge\&logo=openjdk\&logoColor=white)
 ![Hibernate ORM](https://img.shields.io/badge/Hibernate_ORM-59666C?style=for-the-badge\&logo=hibernate\&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge\&logo=fastapi\&logoColor=white)
-
-### 🗄️ Databases
-
 ![MySQL](https://img.shields.io/badge/MySQL-005C84?style=for-the-badge\&logo=mysql\&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge\&logo=postgresql\&logoColor=white)
-
-### 🔗 APIs & Security
-
 ![API](https://img.shields.io/badge/API-FF1493?style=for-the-badge\&logo=fastapi\&logoColor=white)
 ![REST API](https://img.shields.io/badge/REST_API-00A86B?style=for-the-badge\&logo=swagger\&logoColor=white)
 ![Authentication](https://img.shields.io/badge/Authentication-DC143C?style=for-the-badge\&logo=auth0\&logoColor=white)
 ![Authorization](https://img.shields.io/badge/Authorization-663399?style=for-the-badge\&logo=keycloak\&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge\&logo=postman\&logoColor=white)
-
-### ☁️ Cloud, Deployment & Development Tools
-
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge\&logo=amazonwebservices\&logoColor=FF9900)
 ![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge\&logo=vite\&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge\&logo=vercel\&logoColor=white)
