@@ -99,9 +99,3 @@ Built a responsive **Notes Application** using React that allows users to create
 <b>My GitHub Stats</b>
 
 <a href="http://www.github.com/rafivalih"><img src="https://github-readme-streak-stats.herokuapp.com/?user=rafivalih&stroke=ffffff&background=1c1917&ring=0891b2&fire=0891b2&currStreakNum=ffffff&currStreakLabel=0891b2&sideNums=ffffff&sideLabels=ffffff&dates=ffffff&hide_border=true" /></a>
-
-<b>Top Repositories</b>
-
-<div width="100%" align="center"><a href="https://github.com/rafivalih/ResumeX" align="left"><img align="left" width="45%" src="https://github-readme-stats.vercel.app/api/pin/?username=rafivalih&repo=ResumeX&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true&locale=en" /></a><a href="https://github.com/rafivalih/Ishaani Agro" align="right"><img align="right" width="45%" src="https://github-readme-stats.vercel.app/api/pin/?username=rafivalih&repo=Ishaani Agro&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true&locale=en" /></a></div><br /><br /><br /><br /><br /><br /><br />
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=rafivalih&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
-
