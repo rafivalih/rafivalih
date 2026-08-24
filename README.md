@@ -1,10 +1,19 @@
+<p align="center">
+  <a href="https://github.com/rafivalih">
+    <img src="https://capsule-render.vercel.app/api?type=transparent&fontColor=2ea043&fontSize=54&height=90&width=890&text=Hello!%20I'm%20Rafivali%20Shaik" alt="Hello! I&#39;m Rafivali Shaik" />
+  </a>
+</p>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Caveat&weight=600&size=26&pause=1000&color=56d4dd&center=true&vCenter=true&width=820&height=44&lines=Open-source%20projects%20and%20full-stack%20web%20applications" alt="Typing headlines" />
+</p>
+
 # 💫 About Me:
 I am a Java Full Stack Developer with hands-on experience in building responsive, user-friendly, and scalable web applications using React, JavaScript, HTML, CSS, Tailwind CSS, Java, Spring Boot, REST APIs, and databases.I have developed multiple real-world projects, including a Personal Portfolio, Notes App, Quiz Application, responsive business websites, and full-stack applications, with a strong focus on clean UI, performance, maintainable code, and seamless user experiences.On the backend, I work with Core Java, Spring Boot, RESTful APIs, database integration, and backend application development, while continuously strengthening my knowledge of Data Structures & Algorithms (DSA) and problem-solving.
 I enjoy transforming ideas into practical applications and continuously expanding my knowledge across both frontend and backend technologies. I am eager to contribute to real-world software projects, collaborate with development teams, and build reliable end-to-end applications while growing as a professional Full Stack Developer.<br>
 
 
 ## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/rafivalih-shaik/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:rafivalihshaik@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/rafivalih-shaik/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:rafivalihshaik@gmail.com) [![Portfolio](https://img.shields.io/badge/Portfolio-4285F4.svg?logo=googlechrome&logoColor=white)](https://rafivalih.github.io/Portfolio-RH/)
 
 # 💻 Tech Stack:
 
@@ -89,13 +98,25 @@ Built a responsive **Notes Application** using React that allows users to create
 
 
 
-
-
 # 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=rafivalih&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=rafivalih&theme=dark&hide_border=false)<br/>
+<p>
+  <img height="165" src="https://github-readme-stats-five-sigma-99.vercel.app/api?username=rafivalih&show_icons=true&theme=tokyonight&title_color=2ea043&icon_color=2ea043&hide_border=true&bg_color=00000000&count_private=true" alt="stats" />
+  <img height="165" src="https://github-readme-stats-five-sigma-99.vercel.app/api/top-langs/?username=rafivalih&layout=compact&theme=tokyonight&title_color=2ea043&icon_color=2ea043&hide_border=true&bg_color=00000000&langs_count=8" alt="top langs" />
+</p>
 
+### 📈 Contribution Graph
 
-<b>My GitHub Stats</b>
+<p align="center">
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=rafivalih&bg_color=00000000&color=2ea043&line=2ea043&point=c9d1d9&area=true&hide_border=true" alt="activity graph" />
+</p>
+
+### 💭 Dev Quote
+
+<p align="center">
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Dev quote" />
+</p>
+
+---
+<p align="center"><i>⭐️ From <a href="https://github.com/rafivalih">rafivalih</a></i></p>
 
 <a href="http://www.github.com/rafivalih"><img src="https://github-readme-streak-stats.herokuapp.com/?user=rafivalih&stroke=ffffff&background=1c1917&ring=0891b2&fire=0891b2&currStreakNum=ffffff&currStreakLabel=0891b2&sideNums=ffffff&sideLabels=ffffff&dates=ffffff&hide_border=true" /></a>
