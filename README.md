@@ -1,100 +1,22 @@
-# 💫 About Me:
-I am a Java Full Stack Developer with hands-on experience in building responsive, user-friendly, and scalable web applications using React, JavaScript, HTML, CSS, Tailwind CSS, Java, Spring Boot, REST APIs, and databases.I have developed multiple real-world projects, including a Personal Portfolio, Notes App, Quiz Application, responsive business websites, and full-stack applications, with a strong focus on clean UI, performance, maintainable code, and seamless user experiences.On the backend, I work with Core Java, Spring Boot, RESTful APIs, database integration, and backend application development, while continuously strengthening my knowledge of Data Structures & Algorithms (DSA) and problem-solving.
-I enjoy transforming ideas into practical applications and continuously expanding my knowledge across both frontend and backend technologies. I am eager to contribute to real-world software projects, collaborate with development teams, and build reliable end-to-end applications while growing as a professional Full Stack Developer.<br>
+<h1 align="center">Hi 👋, I'm Rafivalih Shaik</h1>
+<h3 align="center">A passionate frontend developer from India</h3>
 
+<p align="left"> <img src="https://komarev.com/ghpvc/?username=rafivalih&label=Profile%20views&color=0e75b6&style=flat" alt="rafivalih" /> </p>
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/rafivalih-shaik/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:rafivalihshaik@gmail.com)
+- 👨‍💻 All of my projects are available at [https://rafivalih.github.io/Portfolio-RH/](https://rafivalih.github.io/Portfolio-RH/)
 
-# 💻 Tech Stack:
+- 📫 How to reach me **rafivalihshaik@gmail.com**
 
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge\&logo=react\&logoColor=61DAFB)
-![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge\&logo=react-router\&logoColor=white)
-![Redux](https://img.shields.io/badge/Redux-764ABC?style=for-the-badge\&logo=redux\&logoColor=white)
-![React Hook Form](https://img.shields.io/badge/React_Hook_Form-EC5990?style=for-the-badge\&logo=reacthookform\&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge\&logo=javascript\&logoColor=F7DF1E)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge\&logo=html5\&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge\&logo=css3\&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge\&logo=tailwindcss\&logoColor=white)
-![Material UI](https://img.shields.io/badge/Material_UI-007FFF?style=for-the-badge\&logo=mui\&logoColor=white)
-![Context API](https://img.shields.io/badge/Context_API-008080?style=for-the-badge\&logo=react\&logoColor=white)
-![Responsive Web Design](https://img.shields.io/badge/Responsive_Design-8A2BE2?style=for-the-badge\&logo=googlechrome\&logoColor=white)
-![SEO](https://img.shields.io/badge/SEO-228B22?style=for-the-badge\&logo=google\&logoColor=white)
-![Static Site Generation (SSG)](https://img.shields.io/badge/Static_Site_Generation_\(SSG\)-FF6F61?style=for-the-badge\&logo=nextdotjs\&logoColor=white)
-![Server-Side Rendering (SSR)](https://img.shields.io/badge/Server--Side_Rendering_\(SSR\)-4B0082?style=for-the-badge\&logo=nextdotjs\&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge\&logo=openjdk\&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge\&logo=springboot\&logoColor=white)
-![Spring Framework](https://img.shields.io/badge/Spring_Framework-32CD32?style=for-the-badge\&logo=spring\&logoColor=white)
-![Servlet](https://img.shields.io/badge/Java_Servlet-FF4500?style=for-the-badge\&logo=apachetomcat\&logoColor=white)
-![JSP](https://img.shields.io/badge/JSP-4169E1?style=for-the-badge\&logo=java\&logoColor=white)
-![JDBC](https://img.shields.io/badge/JDBC-DAA520?style=for-the-badge\&logo=openjdk\&logoColor=white)
-![Hibernate ORM](https://img.shields.io/badge/Hibernate_ORM-59666C?style=for-the-badge\&logo=hibernate\&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge\&logo=fastapi\&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-005C84?style=for-the-badge\&logo=mysql\&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge\&logo=postgresql\&logoColor=white)
-![API](https://img.shields.io/badge/API-FF1493?style=for-the-badge\&logo=fastapi\&logoColor=white)
-![REST API](https://img.shields.io/badge/REST_API-00A86B?style=for-the-badge\&logo=swagger\&logoColor=white)
-![Authentication](https://img.shields.io/badge/Authentication-DC143C?style=for-the-badge\&logo=auth0\&logoColor=white)
-![Authorization](https://img.shields.io/badge/Authorization-663399?style=for-the-badge\&logo=keycloak\&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge\&logo=postman\&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge\&logo=amazonwebservices\&logoColor=FF9900)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge\&logo=vite\&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge\&logo=vercel\&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge\&logo=githubactions\&logoColor=white)
+- 📄 Know about my experiences [https://drive.google.com/file/d/1K-Uq2ask6ZGv1lSkfyUQH0lCSY3nNG6L/view?usp=sharing](https://drive.google.com/file/d/1K-Uq2ask6ZGv1lSkfyUQH0lCSY3nNG6L/view?usp=sharing)
 
-## 🚀 Projects
+<h3 align="left">Connect with me:</h3>
+<p align="left">
+<a href="https://linkedin.com/in/https://www.linkedin.com/in/rafivalih-shaik/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/rafivalih-shaik/" height="30" width="40" /></a>
+</p>
 
-### 📄 ResumeX – Resume Builder & ATS Optimization Platform
+<h3 align="left">Languages and Tools:</h3>
+<p align="left"> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nextjs.org/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="nextjs" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://redux.js.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redux/redux-original.svg" alt="redux" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> </p>
 
-**Repository:** ResumeX
-**Domain:** Frontend Development
-**Tools & Tech:** React, JavaScript, Tailwind CSS, REST APIs
-**Skills Applied:** React Development, State Management, Responsive Design, Resume Generation, UI/UX
+<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=rafivalih&show_icons=true&locale=en&layout=compact" alt="rafivalih" /></p>
 
-**Description:**
-Developed **ResumeX**, a modern resume-building web application designed to help users create professional and ATS-friendly resumes. Built reusable React components, dynamic resume templates, form-based data handling, and real-time resume previews. Focused on responsive design, clean user experience, and structured resume generation across different devices.
-
-📌 *Impact:* Simplifies the resume creation process and helps job seekers build professional, well-structured, and ATS-friendly resumes.
-
----
-
-### 💼 Personal Portfolio Website
-
-**Repository:** Portfolio-RH
-**Domain:** Frontend Web Development
-**Tools & Tech:** HTML5, CSS3, JavaScript, Responsive Design
-**Skills Applied:** Frontend Development, UI/UX, Responsive Design, DOM Manipulation
-
-**Description:**
-Designed and developed a responsive **Personal Portfolio Website** to showcase my technical skills, projects, education, and professional profile. Implemented responsive layouts, interactive UI elements, and smooth navigation to provide a consistent experience across desktop, tablet, and mobile devices.
-
-📌 *Impact:* Provides a centralized professional platform to showcase my development skills, projects, and experience to recruiters and potential collaborators.
-
----
-
-### 📝 Notes App
-
-**Repository:** Notes-App
-**Domain:** Frontend Web Development
-**Tools & Tech:** React, JavaScript, Tailwind CSS, LocalStorage
-**Skills Applied:** React Components, State Management, CRUD Operations, Local Storage, Responsive UI
-
-**Description:**
-Built a responsive **Notes Application** using React that allows users to create, edit, organize, and delete notes through a simple and intuitive interface. Integrated browser LocalStorage to persist user data across sessions and implemented reusable components for better maintainability.
-
-📌 *Impact:* Demonstrates practical implementation of React state management, CRUD functionality, persistent browser storage, and component-based application development.
-
-
-
-
-
-
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=rafivalih&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=rafivalih&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=rafivalih&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
-
-
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=rafivalih&show_icons=true&locale=en" alt="rafivalih" /></p>
