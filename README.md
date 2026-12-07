@@ -13,7 +13,7 @@ I enjoy transforming ideas into practical applications and continuously expandin
 
 
 ## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/rafivalih-shaik/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:rafivalihshaik@gmail.com) [![Portfolio](https://img.shields.io/badge/Portfolio-4285F4.svg?logo=googlechrome&logoColor=white)](https://rafivalih.github.io/Portfolio-RH/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rafivalih-shaik/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:rafivalihshaik@gmail.com) [![Portfolio](https://img.shields.io/badge/Portfolio-4285F4.svg?logo=googlechrome&logoColor=white)](https://rafivalih.github.io/Portfolio-RH/)
 
 # 💻 Tech Stack:
 
